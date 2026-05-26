@@ -38,10 +38,12 @@ h2 {
 a, .hero-text p {
     color: #ffc2da;
 }
+
+.cta-bubble,
 .author,
 a, 
 .hero-text p,
-.hero-text button, 
+button, 
 .info h3{
     font-family: "DM Sans" sans-serif;
     font-size: 18px;
@@ -71,6 +73,14 @@ h1 {
     color: #7a0030;
     font-weight: bold;
     border: 0;
+    padding: 8px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 10px;
+}
+
+button{
+    font-weight: bold;
     padding: 8px;
     padding-left: 20px;
     padding-right: 20px;
@@ -161,4 +171,42 @@ h1 {
 .author {
     color: #c0185a;
     font-weight: 900;
+}
+
+.call-to-action {
+    background-color: white;
+}
+
+.cta-bubble {
+    background-color: #c0185a;
+    margin: auto;
+    width: 800px;
+    margin-top: 80px; 
+    margin-bottom: 80px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 48px;
+    padding-bottom: 48px;
+}
+
+.call-to-action button {
+    background-color: #c0185a;
+    border-color: #ffe600;
+    border-style: solid;
+    color: #ffe600;
+}
+
+.cta-text {
+    color: #fde8f2;
+}
+
+.cta-text h2 {
+    font-size: 18px;
+    margin: 0;
+}
+
+.cta-text p {
+    margin: 0;
 }
