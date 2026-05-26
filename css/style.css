@@ -14,6 +14,7 @@ body {
     gap: 20px;
 }
 
+.quote-text,
 .logo,
 h1,
 h2 {
@@ -37,7 +38,7 @@ h2 {
 a, .hero-text p {
     color: #ffc2da;
 }
-
+.author,
 a, 
 .hero-text p,
 .hero-text button, 
@@ -127,4 +128,35 @@ h1 {
     display: flex;
     flex-direction: column;
     align-items: center;
+}
+
+.quote {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #fde8f2;
+    padding-bottom: 48px;
+    padding-top: 48px;
+}
+
+.quote p {
+    text-align:right;
+}
+ 
+.quote p,
+.quote-text {
+    width: 400px;
+    margin: 0;
+}
+
+.quote-text {
+    font-weight: 300;
+    color: #7a0030;
+    font-size: 36px;
+    font-style: italic;
+}
+
+.author {
+    color: #c0185a;
+    font-weight: 900;
 }
