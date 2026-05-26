@@ -1,0 +1,31 @@
+body {
+    margin: 0;
+}
+.header {
+    background-color: #c0185a;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header p {
+    font-family: "DM Serif Display", serif;
+    color: #fff0f6;
+    letter-spacing: 0.20em;
+    font-size: 24px;
+    margin-left: 150px;
+}
+
+.navigation-links {
+    display: flex;
+    gap: 18px;
+    margin-right: 150px;
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    font-family: "DM Sans" sans-serif;
+    color: #ffc2da;
+    font-size: 18px;
+}
