@@ -210,3 +210,14 @@ button{
 .cta-text p {
     margin: 0;
 }
+
+.footer p {
+    width: 200px;
+    margin: auto;
+    color: #c0185a;
+}
+
+.footer {
+    background-color: #fde8f2;
+    padding: 48px;
+}
